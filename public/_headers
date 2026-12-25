@@ -12,5 +12,8 @@
 /_astro/*:
   Cache-Control: public, max-age=31536000, immutable
 
-/favicon.svg:
+/llms.txt:
   Cache-Control: public, max-age=86400
+
+/images/*:
+  Cache-Control: public, max-age=31536000, immutable

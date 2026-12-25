@@ -24,29 +24,6 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
 
-    // Lightweight privacy-friendly analytics endpoint (no PII, no cookies).
-    // Free-plan safe: in-memory only, always 204.
-    if (url.pathname === '/api/track') {
-      if (request.method === 'OPTIONS') {
-        return new Response(null, {
-          status: 204,
-          headers: {
-            'Access-Control-Allow-Origin': `https://${SITE_HOST}`,
-            'Access-Control-Allow-Methods': 'POST, OPTIONS',
-            'Access-Control-Allow-Headers': 'Content-Type',
-            'Access-Control-Max-Age': '86400',
-          },
-        });
-      }
-      return new Response(null, {
-        status: 204,
-        headers: {
-          'Access-Control-Allow-Origin': `https://${SITE_HOST}`,
-          'Cache-Control': 'no-store',
-        },
-      });
-    }
-
     const original = url.toString();
     const host = url.hostname.toLowerCase();
     const forwardedProto = request.headers.get('X-Forwarded-Proto');

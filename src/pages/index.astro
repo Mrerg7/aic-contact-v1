@@ -6,7 +6,7 @@ import { SITE_URL } from '../lib/seo';
 
 const title = 'aic.contact | Premium Domain for Sale | AIC Contact';
 const description =
-  'Buy aic.contact for $4,444 USD — premium 3-letter AI domain for sale. Escrow-protected transfer, instant ownership. Make an offer or buy now.';
+  'aic.contact is for sale — premium 3-letter AI domain available on an offer-only basis. Serious offers considered with escrow-protected ownership transfer.';
 const ogImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/581e6a5a-e4eb-4a01-a5d3-e85e52022d00/public';
 const heroBgImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/581e6a5a-e4eb-4a01-a5d3-e85e52022d00/public';
 const canonical = `${SITE_URL}/`;
@@ -18,12 +18,12 @@ const faqs = [
     a: 'Yes. aic.contact is available for immediate acquisition. It is a premium ultra-short .contact domain with built-in meaning, offered as a one-time purchase with full ownership transfer.',
   },
   {
-    q: 'How much does aic.contact cost?',
-    a: 'The listed acquisition price is $4,444 USD, one-time. Flexible terms and serious offers are considered — use the inquiry form below to submit an offer.',
+    q: 'How is aic.contact priced?',
+    a: 'aic.contact is offered on an offer-only basis — serious offers considered. Email sales@desertrich.com with your offer and intended use for a confidential response.',
   },
   {
-    q: 'How do I buy aic.contact safely?',
-    a: 'Every transaction is completed through Escrow.com. Your payment is held securely by Escrow until the domain is transferred to your registrar and you confirm control — neither side is exposed to risk.',
+    q: 'How do I acquire aic.contact safely?',
+    a: 'Every transaction is completed through a mutually agreed escrow provider chosen by buyer and seller. Funds are held securely until the domain is transferred to your registrar and you confirm control.',
   },
   {
     q: 'How fast is the ownership transfer?',
@@ -75,70 +75,24 @@ const faqs = [
           ],
         },
         {
-          '@type': 'Product',
-          '@id': `${canonical}#product`,
-          name: 'aic.contact Domain',
+          '@type': 'WebPage',
+          '@id': `${canonical}#webpage`,
+          url: canonical,
+          name: title,
+          description: description,
+          inLanguage: 'en-US',
+          isPartOf: { '@id': `${canonical}#website` },
+          about: { '@id': `${canonical}#domain` },
+          primaryImageOfPage: { '@type': 'ImageObject', url: ogImage },
+        },
+        {
+          '@type': 'Thing',
+          '@id': `${canonical}#domain`,
+          name: 'aic.contact',
           description:
-            'Premium ultra-short .contact domain name with built-in meaning — Artificial Intelligence Contact. Ideal for AI consulting, agencies, personal brands, and product contact layers. One-time acquisition with full ownership transfer.',
+            'Premium ultra-short .contact domain name with built-in meaning — Artificial Intelligence Contact. Available for acquisition on an offer-only basis with escrow-protected transfer.',
+          url: canonical,
           image: ogImage,
-          brand: {
-            '@type': 'Brand',
-            name: 'aic.contact',
-          },
-          category: 'Domain Names',
-          offers: {
-            '@type': 'Offer',
-            availability: 'https://schema.org/InStock',
-            price: '4444',
-            priceCurrency: 'USD',
-            priceValidUntil: '2027-12-31',
-            url: canonical,
-            businessFunction: 'https://schema.org/Sell',
-            seller: { '@id': `${canonical}#organization` },
-            hasMerchantReturnPolicy: {
-              '@type': 'MerchantReturnPolicy',
-              returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
-              applicableCountry: 'WW',
-              returnMethod: 'https://schema.org/ReturnNotPermitted',
-            },
-            shippingDetails: {
-              '@type': 'OfferShippingDetails',
-              shippingDestination: {
-                '@type': 'DefinedRegion',
-                addressCountry: 'WW',
-              },
-              deliveryTime: {
-                '@type': 'ShippingDeliveryTime',
-                businessDays: {
-                  '@type': 'OpeningHoursSpecification',
-                  dayOfWeek: [
-                    'https://schema.org/Monday',
-                    'https://schema.org/Tuesday',
-                    'https://schema.org/Wednesday',
-                    'https://schema.org/Thursday',
-                    'https://schema.org/Friday',
-                  ],
-                },
-                handlingTime: {
-                  '@type': 'QuantitativeValue',
-                  minValue: 0,
-                  maxValue: 1,
-                  unitCode: 'DAY',
-                },
-                transitTime: {
-                  '@type': 'QuantitativeValue',
-                  minValue: 0,
-                  maxValue: 0,
-                  unitCode: 'DAY',
-                },
-              },
-              shippingRate: {
-                '@type': 'MonetaryAmount',
-                value: 0,
-                currency: 'USD',
-              },
-            },
-          },
         },
         {
           '@type': 'FAQPage',
@@ -183,11 +137,10 @@ const faqs = [
         Direct. Precise. Unmistakable.
       </p>
 
-      <!-- Price above the fold (CRO) -->
+      <!-- Availability above the fold -->
       <div class="flex items-center justify-center gap-x-3 mb-6" role="status" aria-live="polite">
-        <span class="text-4xl md:text-5xl font-semibold tracking-tighter text-white">$4,444</span>
-        <span class="text-white/50 text-lg">USD</span>
-        <span class="hidden sm:inline-flex items-center px-3 py-1 rounded-full bg-emerald-400/10 border border-emerald-400/30 text-emerald-300 text-xs font-semibold tracking-wide">AVAILABLE NOW</span>
+        <span class="text-2xl md:text-3xl font-semibold tracking-tight text-white">Serious offers considered</span>
+        <span class="hidden sm:inline-flex items-center px-3 py-1 rounded-full bg-emerald-400/10 border border-emerald-400/30 text-emerald-300 text-xs font-semibold tracking-wide">FOR SALE</span>
       </div>
       <p class="text-sm text-white/60 mb-2">
         <span class="inline-flex items-center gap-x-1.5">
@@ -203,17 +156,17 @@ const faqs = [
           data-cta="hero-buy-now"
           class="group w-full sm:w-auto inline-flex items-center justify-center gap-x-3 px-9 min-h-[48px] py-4 text-lg font-semibold rounded-3xl bg-gradient-to-r from-[#22f5ff] to-[#a855f7] text-[#0a0a0f] hover:brightness-105 active:scale-[0.985] transition-all shadow-xl shadow-[#22f5ff]/20"
         >
-          <span>Buy Now — $4,444</span>
+          <span>Make an Offer</span>
           <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 group-hover:translate-x-0.5 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" d="M14 5l7 7-7 7m-4-7h11" />
           </svg>
         </a>
         <a
-          href="#inquire"
-          data-cta="hero-make-offer"
+          href="mailto:sales@desertrich.com?subject=Offer%3A%20aic.contact"
+          data-cta="hero-email-offer"
           class="w-full sm:w-auto inline-flex items-center justify-center gap-x-2 px-8 min-h-[48px] py-4 text-lg font-medium rounded-3xl border border-white/20 hover:bg-white/5 transition-colors"
         >
-          Make an Offer
+          Email sales@desertrich.com
         </a>
         <a
           href="#meaning"
@@ -252,7 +205,7 @@ const faqs = [
     <div class="max-w-5xl mx-auto px-6 py-5 flex flex-wrap items-center justify-center gap-x-10 gap-y-3 text-sm text-white/70">
       <span class="inline-flex items-center gap-x-2 min-h-[48px]">
         <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 8.944 11.922a12.024 12.024 0 01-4.462-8.968" /></svg>
-        <span><strong class="text-white">Escrow.com</strong> protected transaction</span>
+        <span><strong class="text-white">Escrow-protected</strong> transaction</span>
       </span>
       <span class="inline-flex items-center gap-x-2 min-h-[48px]">
         <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-[#22f5ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
@@ -422,10 +375,9 @@ const faqs = [
       <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-y-8">
         <div>
           <div class="flex items-baseline gap-x-2">
-            <span class="text-7xl font-semibold tracking-tighter">$4,444</span>
-            <span class="text-white/50 text-xl">USD</span>
+            <span class="text-4xl md:text-5xl font-semibold tracking-tighter">Serious offers considered</span>
           </div>
-          <p class="mt-1 text-white/60">One-time acquisition &bull; Full ownership &amp; instant transfer</p>
+          <p class="mt-2 text-white/60">Offer-only domain sale &bull; Full ownership transfer</p>
 
           <div class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
             <div class="flex items-center gap-x-2 text-white/70">
@@ -438,7 +390,7 @@ const faqs = [
               <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
               </svg>
-              <span>Escrow.com protected transaction</span>
+              <span>Mutually agreed escrow transfer</span>
             </div>
           </div>
         </div>
@@ -446,11 +398,11 @@ const faqs = [
         <div class="md:text-right">
           <div class="flex flex-col gap-3">
             <a
-              href="mailto:sales@desertrich.com?subject=Buy%20Now%20—%20aic.contact%20($4,444)&body=Hello,%0D%0A%0D%0AI%20want%20to%20buy%20aic.contact%20now%20at%20the%20listed%20price%20of%20$4,444%20USD.%20Please%20open%20escrow%20and%20send%20next%20steps.%0D%0A%0D%0ABest%20regards,"
-              data-cta="pricing-buy-now"
+              href="mailto:sales@desertrich.com?subject=Offer%3A%20aic.contact&body=Hello%2C%0D%0A%0D%0AI%20am%20interested%20in%20acquiring%20aic.contact.%20Please%20share%20next%20steps.%0D%0A%0D%0AIntended%20use%3A%20%0AOffer%20(USD)%3A%20"
+              data-cta="pricing-make-offer-email"
               class="inline-flex w-full md:w-auto items-center justify-center px-10 min-h-[48px] py-4 rounded-3xl bg-white font-semibold text-[#0a0a0f] text-lg active:scale-[0.985] transition-all hover:bg-white/90"
             >
-              Buy Now — $4,444
+              Submit an Offer
             </a>
             <div class="flex flex-col sm:flex-row md:justify-end gap-3">
               <a
@@ -469,7 +421,7 @@ const faqs = [
               </a>
             </div>
           </div>
-          <p class="text-xs text-white/50 mt-3 md:mt-2">Serious buyers only. Flexible terms considered. Escrow.com protected.</p>
+          <p class="text-xs text-white/50 mt-3 md:mt-2">Serious offers considered. Transfer through a mutually agreed escrow provider.</p>
         </div>
       </div>
     </div>
@@ -505,7 +457,7 @@ const faqs = [
     <div class="glass rounded-3xl p-8 md:p-10 flex flex-col md:flex-row md:items-center gap-6 justify-between">
       <div>
         <h3 class="font-semibold text-xl tracking-tight mb-2">Short AI domains keep appreciating</h3>
-        <p class="text-white/60 text-sm max-w-xl">Ultra-short, meaning-rich names in transformative tech verticals historically command premiums. See public comparable sales and how we priced aic.contact.</p>
+        <p class="text-white/60 text-sm max-w-xl">Ultra-short, meaning-rich names in transformative tech verticals historically command premiums. See public comparable sales bands for short AI and 3-letter domains.</p>
       </div>
       <a href="/comparable-sales/" data-cta="proof-comps" class="shrink-0 inline-flex items-center justify-center px-6 min-h-[48px] py-3 rounded-2xl border border-white/20 hover:bg-white/5 font-medium transition-all">View comparable sales</a>
     </div>
@@ -546,121 +498,42 @@ const faqs = [
         <p class="mt-3 text-white/70">Submit your inquiry. We respond personally to serious buyers within 24 hours.</p>
       </div>
 
-      <!-- Form -->
-      <form id="inquiry-form" class="glass rounded-3xl p-8 md:p-10 space-y-6" novalidate>
-        <!-- Honeypot (spam trap — humans leave empty) -->
-        <div class="hidden" aria-hidden="true">
-          <label for="company-website">Website</label>
-          <input type="text" id="company-website" name="company-website" tabindex="-1" autocomplete="off" />
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <div>
-            <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="name">FULL NAME</label>
-            <input type="text" id="name" name="name" required autocomplete="name" placeholder="Ada Lovelace"
-                   class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 py-3.5 text-white placeholder:text-white/40" />
-          </div>
-          <div>
-            <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="email">EMAIL ADDRESS</label>
-            <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@company.com"
-                   class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 py-3.5 text-white placeholder:text-white/40" />
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="org">ORGANIZATION OR INTENDED USE (OPTIONAL)</label>
-          <input type="text" id="org" name="org" autocomplete="organization" placeholder="AI consultancy / personal brand / product"
-                 class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 py-3.5 text-white placeholder:text-white/40" />
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <div>
-            <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="offer">YOUR OFFER (OPTIONAL)</label>
-            <div class="relative">
-              <span class="absolute left-5 top-1/2 -translate-y-1/2 text-white/40" aria-hidden="true">$</span>
-              <input type="text" id="offer" name="offer" inputmode="numeric" placeholder="4444"
-                     class="form-input w-full bg-white/5 border border-white/15 rounded-2xl pl-8 pr-5 py-3.5 text-white placeholder:text-white/40" />
-            </div>
-          </div>
-          <div>
-            <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="timeline">TIMELINE</label>
-            <select id="timeline" name="timeline" class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 py-[15px] text-white">
-              <option value="" class="bg-[#1a1a2e]">Select preferred timeline</option>
-              <option value="immediate" class="bg-[#1a1a2e]">Immediate (within 7 days)</option>
-              <option value="2weeks" class="bg-[#1a1a2e]">Within 2 weeks</option>
-              <option value="month" class="bg-[#1a1a2e]">Within 30 days</option>
-              <option value="flexible" class="bg-[#1a1a2e]">Flexible / exploring</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="message">MESSAGE OR QUESTIONS</label>
-          <textarea id="message" name="message" rows="4" placeholder="What is your vision for aic.contact?"
-                    class="form-input w-full bg-white/5 border border-white/15 rounded-3xl px-5 py-4 text-white placeholder:text-white/40 resize-y min-h-[110px]"></textarea>
-        </div>
-
-        <p id="form-error" class="hidden text-sm text-red-300" role="alert"></p>
-
-        <button type="submit" data-cta="form-submit"
-                class="w-full min-h-[48px] py-4 rounded-3xl bg-gradient-to-r from-[#22f5ff] to-[#a855f7] font-semibold text-[#0a0a0f] text-lg tracking-[-0.2px] active:scale-[0.985] transition-all hover:brightness-105 disabled:opacity-60">
-          Submit Secure Inquiry
-        </button>
-
-        <p class="text-center text-[10px] text-white/50 tracking-wide">Your information is kept confidential. All transactions protected via escrow.</p>
-      </form>
-
-      <!-- Success Message (hidden by default) -->
-      <div id="success-message" class="hidden mt-6 glass rounded-3xl p-8 border border-emerald-400/30 text-center">
-        <div class="mx-auto w-14 h-14 rounded-full bg-emerald-400/10 flex items-center justify-center mb-5">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7" />
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 21V3" />
-          </svg>
-        </div>
-        <h3 class="text-2xl font-semibold tracking-tight mb-2">Your inquiry is ready to send</h3>
-        <p class="text-white/70 max-w-md mx-auto">
-          Your email app should have opened with your inquiry pre-filled — hit send and we'll respond personally within 24 hours.
-          If it didn't open, email <a href="mailto:sales@desertrich.com" class="text-[#22f5ff] hover:underline font-medium">sales@desertrich.com</a> directly.
+      <!-- Direct Email Acquisition Card (no POST forms) -->
+      <div class="glass rounded-3xl p-8 md:p-10 text-center space-y-6">
+        <p class="text-xs font-semibold uppercase tracking-[2px] text-[#22f5ff]">Offer-Only Domain Sale</p>
+        <h3 class="text-2xl font-semibold tracking-tight text-white">Serious offers considered</h3>
+        <p class="text-white/70 max-w-lg mx-auto leading-relaxed">
+          Send your offer and intended use directly to <strong class="text-white">sales@desertrich.com</strong>.
+          Confidential response within 24 hours; transfer completed through an escrow provider chosen by buyer and seller.
         </p>
-        <button type="button" id="reset-form-btn"
-                class="mt-6 min-h-[48px] px-4 text-sm font-medium text-white/60 hover:text-white underline underline-offset-4">Submit another inquiry</button>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+          <a
+            href="mailto:sales@desertrich.com?subject=Offer%3A%20aic.contact&body=Hello%2C%0D%0A%0D%0AI%20am%20interested%20in%20acquiring%20aic.contact.%0D%0A%0D%0AIntended%20use%3A%20%0AOffer%20(USD)%3A%20%0A%0ABest%20regards%2C"
+            data-cta="inquire-email-direct"
+            class="inline-flex w-full sm:w-auto items-center justify-center px-9 min-h-[48px] py-4 rounded-2xl bg-gradient-to-r from-[#22f5ff] to-[#a855f7] text-[#0a0a0f] font-semibold text-base hover:brightness-105 transition-all"
+          >
+            Email sales@desertrich.com
+          </a>
+          <a
+            href="/valuation-guide/"
+            class="inline-flex w-full sm:w-auto items-center justify-center px-7 min-h-[48px] py-4 rounded-2xl border border-white/20 text-white/90 font-medium hover:bg-white/5 transition-all"
+          >
+            Valuation Guide
+          </a>
+        </div>
+        <div class="pt-4 border-t border-white/10 text-xs text-white/50">
+          Domain-only sale &bull; Confidential inquiry &bull; Mutually agreed escrow transfer
+        </div>
       </div>
     </div>
   </section>
-
-  <!-- Trust / Footer Bar -->
-  <div class="border-t border-white/10 py-5">
-    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-y-3 text-xs text-white/50">
-      <div>Transactions secured via <span class="font-medium text-white/70">Escrow.com</span> &bull; Premium domain brokerage</div>
-      <div>&copy; 2026 aic.contact &bull; All rights reserved</div>
-    </div>
-  </div>
-
-  <!-- Exit-intent capture (CRO): email capture, once per visitor -->
-  <div id="exit-popup" class="hidden fixed inset-0 z-[60] items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="exit-popup-title">
-    <div class="absolute inset-0 bg-black/70" data-exit-close></div>
-    <div class="relative glass rounded-3xl p-8 md:p-10 max-w-md w-full text-center border border-white/15">
-      <button type="button" data-exit-close aria-label="Close offer" class="absolute top-3 right-3 w-12 h-12 inline-flex items-center justify-center rounded-xl text-white/60 hover:text-white text-xl">×</button>
-      <div class="inline-block px-3.5 py-1 rounded-full bg-white/5 text-xs tracking-[1.5px] font-medium text-white/60 mb-4">BEFORE YOU GO</div>
-      <h2 id="exit-popup-title" class="text-2xl font-semibold tracking-tight mb-2">Get the aic.contact buyer brief</h2>
-      <p class="text-white/60 text-sm mb-6">Valuation comps, transfer checklist, and escrow steps — plus first notice if the price changes. No spam, one email.</p>
-      <form id="exit-form" class="space-y-3">
-        <label class="sr-only" for="exit-email">Email address</label>
-        <input type="email" id="exit-email" required autocomplete="email" placeholder="you@company.com"
-               class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 py-3.5 text-white placeholder:text-white/40" />
-        <button type="submit" data-cta="exit-capture" class="w-full min-h-[48px] py-3.5 rounded-2xl bg-white text-[#0a0a0f] font-semibold hover:bg-white/90 transition-all">Send me the brief</button>
-      </form>
-      <p id="exit-success" class="hidden text-sm text-emerald-300 mt-3">Done — your email app should open with a request for the brief. We'll reply within 24 hours.</p>
-      <button type="button" data-exit-close class="mt-4 min-h-[48px] px-4 text-xs text-white/40 hover:text-white/70 underline underline-offset-4">No thanks, I'm not interested in AI domains</button>
-    </div>
-  </div>
 
   <!-- Sticky mobile CTA (hidden once the inquiry form is in view) -->
   <div id="mobile-cta" class="md:hidden fixed inset-x-0 bottom-0 z-40 translate-y-full transition-transform duration-300 pointer-events-none">
     <div class="mx-3 mb-3 flex items-center justify-between gap-3 rounded-2xl border border-white/15 bg-[#0a0a0f]/95 backdrop-blur-[20px] px-4 py-3 shadow-2xl pointer-events-auto">
       <div class="min-w-0">
         <div class="text-base font-semibold text-white leading-tight truncate">aic.contact</div>
-        <div class="text-xs text-white/50">$4,444 &bull; Escrow protected</div>
+        <div class="text-xs text-white/50">For sale &bull; Serious offers considered</div>
       </div>
       <a href="#inquire" data-cta="mobile-sticky-inquire" class="shrink-0 inline-flex items-center justify-center px-5 min-h-[48px] rounded-xl bg-white text-[#0a0a0f] text-base font-semibold active:scale-[0.985] transition-all">
         Inquire Now
@@ -705,104 +578,6 @@ const faqs = [
     });
   }
 
-  function trackLocal(name: string, data: Record<string, string> = {}) {
-    try {
-      const payload = JSON.stringify({ event: name, ...data, path: location.pathname, ts: Date.now() });
-      if (navigator.sendBeacon) {
-        navigator.sendBeacon('/api/track', new Blob([payload], { type: 'application/json' }));
-      }
-    } catch (e) {}
-  }
-
-  // Form handling — validate, honeypot spam check, then compose pre-filled email
-  function initForm() {
-    const form = document.getElementById('inquiry-form') as HTMLFormElement | null;
-    const successMsg = document.getElementById('success-message');
-    const errBox = document.getElementById('form-error');
-    if (!form) return;
-
-    const resetBtn = document.getElementById('reset-form-btn');
-    if (resetBtn) resetBtn.addEventListener('click', resetForm);
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (errBox) { errBox.classList.add('hidden'); errBox.textContent = ''; }
-
-      // Honeypot: bots fill it, humans don't
-      const trap = (document.getElementById('company-website') as HTMLInputElement | null)?.value;
-      if (trap) return;
-
-      const val = (id: string) => (document.getElementById(id) as HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement | null)?.value?.trim() ?? '';
-      const name = val('name');
-      const email = val('email');
-      if (!name || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        if (errBox) {
-          errBox.textContent = 'Please add your name and a valid email so we can reply within 24 hours.';
-          errBox.classList.remove('hidden');
-        }
-        (document.getElementById(!name ? 'name' : 'email') as HTMLElement | null)?.focus();
-        return;
-      }
-
-      const submitBtn = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
-      if (!submitBtn) return;
-      const originalText = submitBtn.innerHTML;
-      submitBtn.innerHTML = 'Preparing your inquiry...';
-      submitBtn.disabled = true;
-      trackLocal('inquiry_submit', { offer: val('offer') || 'list' });
-
-      const subject = `Acquisition Inquiry — aic.contact${val('offer') ? ` (Offer: $${val('offer')})` : ''}`;
-      const body = [
-        'Hello,',
-        '',
-        'I am interested in acquiring aic.contact.',
-        '',
-        `Name: ${name}`,
-        `Email: ${email}`,
-        val('org') ? `Organization / Intended use: ${val('org')}` : '',
-        val('offer') ? `Offer: $${val('offer')} USD` : 'Offer: Listed price ($4,444 USD)',
-        val('timeline') ? `Timeline: ${(document.getElementById('timeline') as HTMLSelectElement | null)?.selectedOptions?.[0]?.text ?? val('timeline')}` : '',
-        '',
-        val('message') ? `Message:\n${val('message')}` : 'Message: Please send next steps and escrow details.',
-        '',
-        'Best regards,',
-        name,
-      ]
-        .filter((line) => line !== '')
-        .join('\r\n');
-
-      const mailto = `mailto:sales@desertrich.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      setTimeout(() => {
-        window.location.href = mailto;
-        form.style.display = 'none';
-        if (successMsg) {
-          successMsg.classList.remove('hidden');
-          successMsg.classList.add('block');
-        }
-        submitBtn.innerHTML = originalText;
-        submitBtn.disabled = false;
-      }, 400);
-    });
-  }
-
-  function resetForm() {
-    const form = document.getElementById('inquiry-form');
-    const successMsg = document.getElementById('success-message');
-    if (successMsg) {
-      successMsg.classList.add('hidden');
-      successMsg.classList.remove('block');
-    }
-    if (form) {
-      form.style.display = 'block';
-      (form as HTMLFormElement).reset();
-      const submitBtn = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
-      if (submitBtn) {
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = 'Submit Secure Inquiry';
-      }
-    }
-  }
-
   // Urgency: stable pseudo-random weekly viewer count (no cookies, no fingerprinting)
   function initViewerCount() {
     const el = document.getElementById('viewer-count');
@@ -810,63 +585,6 @@ const faqs = [
     const week = Math.floor(Date.now() / (7 * 24 * 3600 * 1000));
     const n = 18 + (week * 37 % 29);
     el.textContent = `${n} buyers`;
-  }
-
-  // Exit-intent popup: desktop mouseleave-to-top + mobile timed fallback, once per 7 days
-  function initExitIntent() {
-    const popup = document.getElementById('exit-popup');
-    if (!popup) return;
-    let shown = false;
-    try {
-      const last = Number(localStorage.getItem('aic-exit-shown') || 0);
-      if (Date.now() - last < 7 * 24 * 3600 * 1000) return;
-    } catch (e) {}
-
-    function show(source: string) {
-      if (shown) return;
-      // Don't interrupt an active inquiry
-      const inquire = document.getElementById('inquire');
-      if (inquire) {
-        const r = inquire.getBoundingClientRect();
-        if (r.top < window.innerHeight && r.bottom > 0) return;
-      }
-      shown = true;
-      try { localStorage.setItem('aic-exit-shown', String(Date.now())); } catch (e) {}
-      popup.classList.remove('hidden');
-      popup.classList.add('flex');
-      trackLocal('exit_popup_shown', { source });
-      (document.getElementById('exit-email') as HTMLElement | null)?.focus();
-    }
-    function hide() {
-      popup.classList.add('hidden');
-      popup.classList.remove('flex');
-    }
-    popup.querySelectorAll('[data-exit-close]').forEach((b) => b.addEventListener('click', hide));
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hide(); });
-
-    // Desktop: cursor leaves viewport at top
-    document.addEventListener('mouseout', (e) => {
-      if (!e.relatedTarget && (e as MouseEvent).clientY <= 0) show('mouseleave');
-    });
-    // Mobile / keyboard: 55s timed fallback, only if user scrolled but hasn't inquired
-    setTimeout(() => {
-      if (!shown && window.scrollY > 600) show('timed');
-    }, 55000);
-
-    const exitForm = document.getElementById('exit-form') as HTMLFormElement | null;
-    if (exitForm) exitForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const email = (document.getElementById('exit-email') as HTMLInputElement | null)?.value?.trim() ?? '';
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        (document.getElementById('exit-email') as HTMLElement | null)?.focus();
-        return;
-      }
-      trackLocal('exit_capture', {});
-      window.location.href = `mailto:sales@desertrich.com?subject=${encodeURIComponent('Buyer brief request — aic.contact')}&body=${encodeURIComponent(`Hello,\n\nPlease send the aic.contact buyer brief (valuation comps + escrow steps).\n\nEmail: ${email}\n\nBest regards,`)}`;
-      const ok = document.getElementById('exit-success');
-      if (ok) ok.classList.remove('hidden');
-      setTimeout(hide, 2500);
-    });
   }
 
   // Sticky mobile CTA: show after scrolling past hero, hide when inquiry form is visible
@@ -897,10 +615,8 @@ const faqs = [
   function initializeSite() {
     initNavbar();
     initSmoothScroll();
-    initForm();
     initMobileCta();
     initViewerCount();
-    initExitIntent();
   }
 
   if (document.readyState === 'loading') {
